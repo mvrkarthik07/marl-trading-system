@@ -1,0 +1,11 @@
+{
+  "best_step": 2500,
+  "best_alpha": 1.0,
+  "best_alpha_per_agent": {
+    "agent_0": 1.0,
+    "agent_1": 1.0,
+    "agent_2": 1.0
+  },
+  "best_score": 1.1164138754595954,
+  "selection_metric": "meta_allocator_sharpe"
+}

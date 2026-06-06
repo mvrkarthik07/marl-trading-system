@@ -1,0 +1,14 @@
+{
+  "deployed_mode":"ANALYST_SELECTED",
+  "alpha":1.0,
+  "benchmark_weight":0.0,
+  "strategy_return":19.95,
+  "strategy_sharpe":1.646,
+  "strategy_max_dd":-7.13,
+  "final_return":19.95,
+  "final_sharpe":1.646,
+  "final_max_dd":-7.13,
+  "benchmark_return":16.75,
+  "benchmark_sharpe":1.345,
+  "benchmark_max_dd":-7.62
+}

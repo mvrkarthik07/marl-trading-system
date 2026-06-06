@@ -1,0 +1,14 @@
+{
+  "deployed_mode":"PURE_MADDPG",
+  "alpha":0.0,
+  "benchmark_weight":0.0,
+  "strategy_return":5.38,
+  "strategy_sharpe":1.053,
+  "strategy_max_dd":-4.18,
+  "final_return":5.38,
+  "final_sharpe":1.053,
+  "final_max_dd":-4.18,
+  "benchmark_return":26.01,
+  "benchmark_sharpe":1.703,
+  "benchmark_max_dd":-12.66
+}
