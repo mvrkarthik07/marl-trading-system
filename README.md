@@ -107,25 +107,21 @@ The deployed portfolio used an analyst fallback dynamic policy with a rolling be
 
 ---
 
-## Period 2 Performance Charts
+## Period 2 Performance Tear Sheets
 
-### Period 2 Return vs Benchmark
+The strongest recent results came from the Period 2 test window. The following tear sheets show the full deployed performance diagnostics for each Period 2 seed/run.
 
-![Period 2 Return vs Benchmark](results/final_readme_run_v3/readme_charts/period2_return_vs_benchmark.png)
+### Period 2 — Seed 42 Tear Sheet
 
-### Period 2 Sharpe Ratio vs Benchmark
+![Period 2 Seed 42 Tear Sheet](results/final_readme_run_v3/p1_s42_tear_sheet.png)
 
-![Period 2 Sharpe Ratio vs Benchmark](results/final_readme_run_v3/readme_charts/period2_sharpe_vs_benchmark.png)
+### Period 2 — Seed 1337 Tear Sheet
 
-### Period 2 Max Drawdown vs Benchmark
+![Period 2 Seed 1337 Tear Sheet](results/final_readme_run_v3/p1_s1337_tear_sheet.png)
 
-![Period 2 Max Drawdown vs Benchmark](results/final_readme_run_v3/readme_charts/period2_drawdown_vs_benchmark.png)
+### Period 2 — Seed 2026 Tear Sheet
 
-### Period 2 Equity Curve and Drawdown
-
-![Period 2 Equity Curve and Drawdown](results/final_readme_run_v3/readme_charts/period2_equity_drawdown.png)
-
----
+![Period 2 Seed 2026 Tear Sheet](results/final_readme_run_v3/p1_s2026_tear_sheet.png)
 
 ## Walk-Forward Aggregate Results
 
